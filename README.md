@@ -1,4 +1,4 @@
-## Olá, Sou André Barez 👋
+## André Barez
 
 
 - 🔭 Atuo com desenvolvimento Full-Stack e QA;
